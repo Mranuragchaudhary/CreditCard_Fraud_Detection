@@ -106,18 +106,6 @@ The model successfully classifies credit card transactions into **Fraudulent** a
 
 ---
 
-## Future Improvements
-
-- Random Forest Classifier
-- XGBoost
-- LightGBM
-- SMOTE for class balancing
-- Hyperparameter tuning
-- Cross-validation
-- ROC-AUC optimization
-
----
-
 ## Author
 
 **Anurag Kumar Chaudhary**
