@@ -38,7 +38,7 @@ Credit card fraud detection is a highly imbalanced classification problem where 
 
 ```
 Credit-Card-Fraud-Detection/
-│── Project_code.ipynb
+│── Credit_Card_Fraud_Detection.ipynb
 │── README.md
 │── requirements.txt
 │── .gitignore
@@ -48,18 +48,23 @@ Credit-Card-Fraud-Detection/
 
 ## Dataset
 
-The dataset is **not included** in this repository because it exceeds GitHub's 100 MB file size limit.
+The dataset is **not included** in this repository because it exceeds GitHub's **100 MB file size limit**.
 
-Download the **Credit Card Fraud Detection Dataset** from Kaggle and place the file `creditcard.csv` in the project directory before running the notebook.
+Download the **Credit Card Fraud Detection Dataset** from Kaggle:
+
+**Kaggle Dataset:** https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+After downloading, place the file `creditcard.csv` in the project directory.
 
 Expected folder structure:
 
-```
+```text
 Credit-Card-Fraud-Detection/
 │── Project_code.ipynb
 │── creditcard.csv
 │── README.md
 │── requirements.txt
+│── .gitignore
 ```
 
 ---
